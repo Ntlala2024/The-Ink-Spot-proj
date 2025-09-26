@@ -1,0 +1,2 @@
+# The Ink Spot proj
+2025 WEDE PROJECT PART
